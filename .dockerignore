@@ -1,0 +1,14 @@
+node_modules
+.next
+.git
+.gitignore
+.env
+.env.*
+!.env.example
+.DS_Store
+coverage
+package-lock.json
+yarn.lock
+Dockerfile*
+docker-compose*.yml
+docs

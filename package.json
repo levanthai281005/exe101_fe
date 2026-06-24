@@ -1,0 +1,53 @@
+{
+  "name": "exe101-fe",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@10.20.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "dev:docker": "next dev --webpack -H 0.0.0.0 -p 3000",
+    "build": "next build",
+    "start": "next start",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "check-types": "tsc --noEmit",
+    "typecheck": "pnpm check-types",
+    "test": "vitest run --passWithNoTests",
+    "test:watch": "vitest",
+    "validate": "pnpm format:check && pnpm lint && pnpm check-types && pnpm test && pnpm build"
+  },
+  "dependencies": {
+    "@hookform/resolvers": "5.4.0",
+    "@radix-ui/react-slot": "1.3.0",
+    "@tanstack/react-query": "5.101.0",
+    "@tanstack/react-query-devtools": "5.101.0",
+    "axios": "1.18.0",
+    "class-variance-authority": "0.7.1",
+    "clsx": "2.1.1",
+    "lucide-react": "1.21.0",
+    "next": "16.2.9",
+    "react": "19.2.7",
+    "react-dom": "19.2.7",
+    "react-hook-form": "7.80.0",
+    "tailwind-merge": "3.6.0",
+    "yup": "1.7.1",
+    "zustand": "5.0.14"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "4.3.1",
+    "@types/node": "26.0.0",
+    "@types/react": "19.2.17",
+    "@types/react-dom": "19.2.3",
+    "eslint": "^9.39.0",
+    "eslint-config-next": "16.2.9",
+    "prettier": "3.8.4",
+    "tailwindcss": "4.3.1",
+    "typescript": "6.0.3",
+    "vitest": "4.1.9"
+  }
+}
